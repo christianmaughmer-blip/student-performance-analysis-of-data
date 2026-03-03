@@ -56,3 +56,15 @@ if all(col in df.columns for col in grade_cols):
     plt.close()
 
     print("Saved correlation heatmap.")
+
+
+Charts will be saved in the `outputs/charts` folder.
+
+## Example Analysis
+
+The analysis identifies patterns in student grade distributions and highlights relationships between multiple grading periods.
+
+## Author
+
+Christian Maughmer  
+Computer Science Graduate
